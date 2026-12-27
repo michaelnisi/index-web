@@ -39,7 +39,7 @@ extension WebsiteController {
         let shownPosts = Array(posts.prefix(max(homePostLimit, 0)))
 
         let data = IndexData(
-            title: "Michael Nisi — Designer and Engineer",
+            title: "Michael Nisi — Design Engineer",
             canonical: .canonicalURL(for: request.uri.path),
             posts: shownPosts,
             hasOlderPosts: shownPosts.count < posts.count
