@@ -126,7 +126,7 @@ private struct JSONFeed: Encodable {
     let home_page_url = "https://michaelnisi.com"
     let feed_url = "https://michaelnisi.com/feed.json"
     let favicon = "https://michaelnisi.com/favicon.ico"
-    let description = "Strong types and single fins."
+    let description = "I design and build apps, back to front."
     let language = "en-US"
     let authors = [JSONFeedAuthor(name: "Michael Nisi", url: "https://michaelnisi.com/about")]
     let items: [JSONFeedItem]

@@ -24,4 +24,4 @@ swift run
 - `Public/` — static assets
 
 ---
-Strong types and single fins. Bring back the personal web 💫
+I design and build apps, back to front.

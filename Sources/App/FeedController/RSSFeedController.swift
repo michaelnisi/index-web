@@ -59,7 +59,7 @@ extension RSSFeedController {
             <channel>
             <title>Michael Nisi</title>
             <link>https://michaelnisi.com</link>
-            <description>Strong types and single fins.</description>
+            <description>I design and build apps, back to front.</description>
             <language>en-us</language>
             <atom:link href="https://michaelnisi.com/feed" rel="self" type="application/rss+xml"/>
             <image>
