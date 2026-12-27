@@ -39,7 +39,7 @@ extension WebsiteController {
         let shownPosts = Array(posts.prefix(max(homePostLimit, 0)))
 
         let data = IndexData(
-            title: "Michael Nisi — Software Engineer & Surfer",
+            title: "Michael Nisi — Design Engineer",
             canonical: .canonicalURL(for: request.uri.path),
             posts: shownPosts,
             hasOlderPosts: shownPosts.count < posts.count
@@ -77,7 +77,7 @@ private struct IndexData {
     init(title: String, canonical: String, posts: [Post], hasOlderPosts: Bool) {
         self.title = title
         self.canonical = canonical
-        description = "Strong types and single fins. Bring back the personal web."
+        description = "I design and build apps, back to front."
         ogType = "website"
         self.posts = posts
         self.hasOlderPosts = hasOlderPosts
