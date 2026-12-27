@@ -77,7 +77,7 @@ private struct IndexData {
     init(title: String, canonical: String, posts: [Post], hasOlderPosts: Bool) {
         self.title = title
         self.canonical = canonical
-        description = "I design and build whole apps, from the server to the UI."
+        description = "I design and build apps, back to front."
         ogType = "website"
         self.posts = posts
         self.hasOlderPosts = hasOlderPosts
